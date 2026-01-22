@@ -1,0 +1,2 @@
+# DEVOPS-Asoslari
+learn devops
